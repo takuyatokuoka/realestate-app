@@ -58,6 +58,11 @@ https://github.com/takuyatokuoka/realestate-app
 - 破壊的な操作（`--force` push、`reset --hard` 等）は使用前にユーザーへ確認する
 - `main`/`master` ブランチへの force push は行わない
 
+## デプロイ情報
+
+- 本番URL： https://realestate-app-f9gg.vercel.app/
+- Supabaseプロジェクト名： realestate-app
+
 ## 開発環境
 
 （プロジェクトが進んだら追記する）
